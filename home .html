@@ -1,0 +1,185 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopEasy - Home</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f4f4;
+        }
+
+        header {
+            background: #222;
+            color: white;
+            padding: 20px 7%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: orange;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        .hero {
+            background: linear-gradient(120deg, #ffcc00, #ff8800);
+            text-align: center;
+            padding: 90px 20px;
+        }
+
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 25px;
+        }
+
+        .hero a {
+            background: #222;
+            color: white;
+            padding: 13px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+
+        .hero a:hover {
+            background: white;
+            color: #222;
+        }
+
+        .categories {
+            padding: 45px 7%;
+            text-align: center;
+        }
+
+        .categories h2 {
+            font-size: 30px;
+            margin-bottom: 30px;
+        }
+
+        .category-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .category {
+            background: white;
+            padding: 35px 15px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #00000015;
+            font-size: 20px;
+        }
+
+        .category:hover {
+            transform: translateY(-5px);
+            transition: 0.3s;
+        }
+
+        .offers {
+            background: #222;
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+
+        .offers h2 {
+            color: orange;
+            margin-bottom: 15px;
+        }
+
+        footer {
+            background: #111;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <div class="logo">ShopEasy 🛍️</div>
+
+        <nav>
+            <a href="home.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="cart.html">Cart 🛒</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Main Banner -->
+    <section class="hero">
+        <h1>Welcome to ShopEasy!</h1>
+        <p>Find Your Favourite Products at Best Prices.</p>
+        <a href="products.html">Shop Now</a>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2>Shop By Category</h2>
+
+        <div class="category-list">
+            <div class="category">👕<br><br>Fashion</div>
+            <div class="category">📱<br><br>Electronics</div>
+            <div class="category">👟<br><br>Shoes</div>
+            <div class="category">⌚<br><br>Accessories</div>
+        </div>
+    </section>
+
+    <!-- Offers -->
+    <section class="offers">
+        <h2>Special Shopping Offers!</h2>
+        <p>Get amazing deals and discounts on your favourite products.</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ShopEasy. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
